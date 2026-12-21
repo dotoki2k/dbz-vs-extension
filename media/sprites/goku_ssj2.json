@@ -1,0 +1,85 @@
+{
+  "name": "goku_ssj2",
+  "form": "ssj2",
+  "cellSize": 80,
+  "columns": 6,
+  "rows": 1,
+  "facing": "right",
+  "paletteColors": 48,
+  "frames": {
+    "idle": {
+      "x": 0,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 14,
+      "contentY": 2,
+      "contentW": 51,
+      "contentH": 76,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "dash": {
+      "x": 80,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 10,
+      "contentY": 6,
+      "contentW": 60,
+      "contentH": 68,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "punch": {
+      "x": 160,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 4,
+      "contentY": 4,
+      "contentW": 71,
+      "contentH": 74,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "kick": {
+      "x": 240,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 3,
+      "contentY": 10,
+      "contentW": 73,
+      "contentH": 60,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "charge": {
+      "x": 320,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 13,
+      "contentY": 3,
+      "contentW": 53,
+      "contentH": 75,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "beam": {
+      "x": 400,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 10,
+      "contentY": 3,
+      "contentW": 59,
+      "contentH": 75,
+      "anchorX": 40,
+      "anchorY": 78,
+      "muzzleX": 69,
+      "muzzleY": 34
+    }
+  }
+}

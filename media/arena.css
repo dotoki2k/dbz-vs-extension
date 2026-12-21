@@ -1,0 +1,54 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: transparent !important;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#arena-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+}
+
+canvas#arena {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+#pause-indicator {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  font-family: var(--vscode-font-family, system-ui, sans-serif);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+  background: rgba(20, 22, 30, 0.65);
+  color: var(--vscode-foreground, #cccccc);
+}
+
+body.vscode-light #pause-indicator,
+body.vscode-high-contrast-light #pause-indicator {
+  background: rgba(240, 240, 240, 0.85);
+}
+
+#pause-indicator.visible {
+  opacity: 0.9;
+}

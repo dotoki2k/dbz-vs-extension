@@ -1,0 +1,251 @@
+{
+  "name": "dbz-ssj2-arena",
+  "displayName": "DBZ Arena: Goku vs Vegeta (SSJ2)",
+  "description": "Watch 32-bit Super Saiyan 2 Goku and Vegeta clash with high-speed melee combos, Instant Transmission, mutual Ki blast volleys, and anime beam struggles directly on your transparent VS Code tab, panel, or sidebar.",
+  "version": "0.2.3",
+  "publisher": "dotoki2k",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dotoki2k/dbz-vs-extension.git"
+  },
+  "icon": "media/icon.png",
+  "galleryBanner": {
+    "color": "#181818",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "dragon ball z",
+    "dbz",
+    "goku",
+    "vegeta",
+    "super saiyan 2",
+    "pets",
+    "pixel art",
+    "fun"
+  ],
+  "activationEvents": [
+    "onStartupFinished",
+    "onView:dbzArena.arenaView",
+    "onView:dbzArena.panelView"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "panel": [
+        {
+          "id": "dbzArenaPanelContainer",
+          "title": "DBZ Arena",
+          "icon": "media/dragonball-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "dbzArenaPanelContainer": [
+        {
+          "type": "webview",
+          "id": "dbzArena.panelView",
+          "name": "Goku vs Vegeta (SSJ2)",
+          "icon": "media/dragonball-icon.svg"
+        }
+      ],
+      "explorer": [
+        {
+          "type": "webview",
+          "id": "dbzArena.arenaView",
+          "name": "DBZ Arena",
+          "icon": "media/dragonball-icon.svg",
+          "contextualTitle": "DBZ Arena: Goku vs Vegeta"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "dbzArena.openTab",
+        "title": "Open in Editor Tab",
+        "category": "DBZ Arena",
+        "icon": "$(link-external)"
+      },
+      {
+        "command": "dbzArena.openTabBeside",
+        "title": "Open in Split Editor Tab (Beside)",
+        "category": "DBZ Arena",
+        "icon": "$(split-horizontal)"
+      },
+      {
+        "command": "dbzArena.beamStruggle",
+        "title": "Beam Struggle (Kamehameha vs Final Flash)",
+        "category": "DBZ Arena",
+        "icon": "$(flame)"
+      },
+      {
+        "command": "dbzArena.randomUltimate",
+        "title": "Trigger Random Ultimate",
+        "category": "DBZ Arena",
+        "icon": "$(zap)"
+      },
+      {
+        "command": "dbzArena.togglePause",
+        "title": "Pause / Resume Battle",
+        "category": "DBZ Arena",
+        "icon": "$(play-circle)"
+      },
+      {
+        "command": "dbzArena.superKamehameha",
+        "title": "Goku: Super Kamehameha",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.instantKamehameha",
+        "title": "Goku: Instant Kamehameha",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.finalFlash",
+        "title": "Vegeta: Final Flash",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.galickGun",
+        "title": "Vegeta: Galick Gun",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.bigBangAttack",
+        "title": "Vegeta: Big Bang Attack",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.kiBarrage",
+        "title": "Ki Blast Volley (Mutual Orb Clash)",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.zVanishClash",
+        "title": "Instant Transmission Duel (Z-Vanish)",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.rushCombo",
+        "title": "High-Speed Rush Combo",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.aerialChase",
+        "title": "Aerial Pursuit Combo",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.flurryClash",
+        "title": "SSJ2 Flurry Clash",
+        "category": "DBZ Arena"
+      },
+      {
+        "command": "dbzArena.powerUp",
+        "title": "SSJ2 Power Up",
+        "category": "DBZ Arena"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "dbzArena.beamStruggle",
+          "when": "view == dbzArena.arenaView || view == dbzArena.panelView",
+          "group": "navigation@1"
+        },
+        {
+          "command": "dbzArena.randomUltimate",
+          "when": "view == dbzArena.arenaView || view == dbzArena.panelView",
+          "group": "navigation@2"
+        },
+        {
+          "command": "dbzArena.togglePause",
+          "when": "view == dbzArena.arenaView || view == dbzArena.panelView",
+          "group": "navigation@3"
+        },
+        {
+          "command": "dbzArena.openTab",
+          "when": "view == dbzArena.arenaView || view == dbzArena.panelView",
+          "group": "navigation@4"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "dbzArena.beamStruggle",
+          "when": "activeWebviewPanelId == 'dbzArena.panel'",
+          "group": "navigation@1"
+        },
+        {
+          "command": "dbzArena.randomUltimate",
+          "when": "activeWebviewPanelId == 'dbzArena.panel'",
+          "group": "navigation@2"
+        },
+        {
+          "command": "dbzArena.togglePause",
+          "when": "activeWebviewPanelId == 'dbzArena.panel'",
+          "group": "navigation@3"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "DBZ Arena (Goku vs Vegeta SSJ2)",
+      "properties": {
+        "dbzArena.combatPace": {
+          "type": "string",
+          "enum": [
+            "calm",
+            "normal",
+            "intense"
+          ],
+          "default": "normal",
+          "description": "Controls how frequently Goku and Vegeta unleash clashes and ultimates."
+        },
+        "dbzArena.targetFps": {
+          "type": "number",
+          "enum": [
+            30,
+            60
+          ],
+          "default": 60,
+          "description": "Animation frame rate cap (choose 30 for lower battery usage on laptops)."
+        },
+        "dbzArena.auraOpacity": {
+          "type": "number",
+          "minimum": 0.2,
+          "maximum": 1.0,
+          "default": 0.85,
+          "description": "Transparency intensity of the Super Saiyan 2 golden Ki flame aura."
+        },
+        "dbzArena.reactToCoding": {
+          "type": "boolean",
+          "default": true,
+          "description": "When enabled, saving files triggers high-energy clashes or signature moves."
+        },
+        "dbzArena.showStatusBarButton": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show a quick-launch 'DBZ Arena' button in the VS Code Status Bar to open the Editor Tab."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "package": "npm run build && npx @vscode/vsce package --no-dependencies",
+    "publish": "npm run build && npx @vscode/vsce publish --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.2.2",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.3"
+  }
+}

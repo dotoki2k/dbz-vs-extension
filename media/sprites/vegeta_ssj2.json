@@ -1,0 +1,85 @@
+{
+  "name": "vegeta_ssj2",
+  "form": "ssj2",
+  "cellSize": 80,
+  "columns": 6,
+  "rows": 1,
+  "facing": "right",
+  "paletteColors": 48,
+  "frames": {
+    "idle": {
+      "x": 0,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 18,
+      "contentY": 10,
+      "contentW": 43,
+      "contentH": 68,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "dash": {
+      "x": 80,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 14,
+      "contentY": 11,
+      "contentW": 52,
+      "contentH": 58,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "punch": {
+      "x": 160,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 7,
+      "contentY": 11,
+      "contentW": 65,
+      "contentH": 67,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "kick": {
+      "x": 240,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 8,
+      "contentY": 10,
+      "contentW": 64,
+      "contentH": 60,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "charge": {
+      "x": 320,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 16,
+      "contentY": 9,
+      "contentW": 48,
+      "contentH": 69,
+      "anchorX": 40,
+      "anchorY": 78
+    },
+    "beam": {
+      "x": 400,
+      "y": 0,
+      "w": 80,
+      "h": 80,
+      "contentX": 14,
+      "contentY": 9,
+      "contentW": 51,
+      "contentH": 69,
+      "anchorX": 40,
+      "anchorY": 78,
+      "muzzleX": 65,
+      "muzzleY": 35
+    }
+  }
+}
