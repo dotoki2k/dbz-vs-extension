@@ -2,6 +2,8 @@
 
 Watch **32-bit pixel art Super Saiyan 2 Goku and Vegeta** duel across your editor with high-speed martial arts combos, Instant Transmission (Z-Vanish) counter-attacks, mutual Ki blast volleys, translucent anime SSJ2 golden auras, crackling bio-lightning, and iconic beam struggles — rendered on a **100% transparent background** that blends seamlessly into any VS Code Dark or Light theme.
 
+![DBZ Arena: Goku vs Vegeta (SSJ2) Demo](media/extension-demo.gif)
+
 ## Features
 
 * **100% Transparent Native VS Code Theme Support**: Automatically adapts aura, lightning, and energy beam contrast live whenever you switch between Dark themes (`Dark Modern`, `Dark+`, `One Dark`, `Tokyo Night`, etc.) and Light themes (`Light Modern`, etc.).
